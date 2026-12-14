@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0130-surrounded-regions](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0130-surrounded-regions) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -151,6 +152,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -158,5 +160,6 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0016-3sum-closest) |
 | [0977-squares-of-a-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
