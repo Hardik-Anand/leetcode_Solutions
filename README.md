@@ -7,6 +7,7 @@
 | [0015-3sum](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0130-surrounded-regions](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0130-surrounded-regions) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0542-01-matrix](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0542-01-matrix) |
@@ -154,6 +155,7 @@
 | [0015-3sum](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -161,5 +163,14 @@
 | ------- |
 | [0015-3sum](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
