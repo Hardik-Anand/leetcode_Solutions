@@ -5,9 +5,10 @@ public:
         int i=0, j=n-1;
         int k=0;
         while(k<=j){
-            if(nums[k]==0 && i!=k){
+            if(nums[k]==0){
                 swap(nums[i],nums[k]);
                 i++;
+                k++;
             }
             else if(nums[k]==2){
                 swap(nums[k],nums[j]);
