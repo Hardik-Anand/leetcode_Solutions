@@ -12,6 +12,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0542-01-matrix](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0542-01-matrix) |
+| [0904-fruit-into-baskets](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1020-number-of-enclaves](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -104,6 +105,7 @@
 | ------- |
 | [0126-word-ladder-ii](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0127-word-ladder) |
+| [0904-fruit-into-baskets](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0904-fruit-into-baskets) |
 ## String
 |  |
 | ------- |
@@ -179,6 +181,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
 |  |
 | ------- |
