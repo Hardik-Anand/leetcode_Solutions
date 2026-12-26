@@ -109,6 +109,7 @@
 | [0076-minimum-window-substring](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0076-minimum-window-substring) |
 | [0126-word-ladder-ii](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0127-word-ladder) |
+| [0202-happy-number](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0202-happy-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0904-fruit-into-baskets) |
 ## String
@@ -171,6 +172,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -213,5 +215,10 @@
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0287-find-the-duplicate-number) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
