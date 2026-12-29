@@ -10,6 +10,7 @@
 | [0053-maximum-subarray](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0130-surrounded-regions](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0130-surrounded-regions) |
+| [0152-maximum-product-subarray](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0287-find-the-duplicate-number) |
@@ -24,6 +25,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0152-maximum-product-subarray) |
 | [0542-01-matrix](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
