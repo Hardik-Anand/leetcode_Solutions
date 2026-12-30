@@ -20,6 +20,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1631-path-with-minimum-effort](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1631-path-with-minimum-effort) |
 ## Dynamic Programming
 |  |
@@ -28,6 +29,7 @@
 | [0152-maximum-product-subarray](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0152-maximum-product-subarray) |
 | [0542-01-matrix](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Hardik-Anand/leetcode_Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Breadth-First Search
 |  |
